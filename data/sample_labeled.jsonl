@@ -1,0 +1,24 @@
+{"text":"The customer loved the fast and friendly service.","label":"yes","id":1}
+{"text":"This product works perfectly and exceeded expectations.","label":"yes","id":2}
+{"text":"The result was accurate, useful, and easy to understand.","label":"yes","id":3}
+{"text":"Delivery arrived early and the package was undamaged.","label":"yes","id":4}
+{"text":"Support solved the problem quickly and professionally.","label":"yes","id":5}
+{"text":"The application is reliable and pleasant to use.","label":"yes","id":6}
+{"text":"Setup was straightforward and the instructions were clear.","label":"yes","id":7}
+{"text":"Performance improved significantly after the update.","label":"yes","id":8}
+{"text":"The response was thoughtful and answered the question.","label":"yes","id":9}
+{"text":"I would confidently recommend this service to others.","label":"yes","id":10}
+{"text":"The customer faced slow and unhelpful service.","label":"no","id":11}
+{"text":"This product failed immediately and missed expectations.","label":"no","id":12}
+{"text":"The result was inaccurate, confusing, and difficult to use.","label":"no","id":13}
+{"text":"Delivery arrived late and the package was damaged.","label":"no","id":14}
+{"text":"Support ignored the problem and never provided a solution.","label":"no","id":15}
+{"text":"The application crashes often and is frustrating to use.","label":"no","id":16}
+{"text":"Setup was complicated and the instructions were unclear.","label":"no","id":17}
+{"text":"Performance became significantly worse after the update.","label":"no","id":18}
+{"text":"The response was careless and did not answer the question.","label":"no","id":19}
+{"text":"I would not recommend this service to anyone.","label":"no","id":20}
+{"text":"  THE CUSTOMER LOVED THE FAST AND FRIENDLY SERVICE.  ","label":"yes","id":21}
+{"text":"This product works perfectly and exceeded expectations.","label":"yes","id":22}
+{"text":"THE CUSTOMER FACED SLOW AND UNHELPFUL SERVICE.","label":"no","id":23}
+{"text":"This product failed immediately and missed expectations.","label":"no","id":24}
